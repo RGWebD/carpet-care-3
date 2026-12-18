@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rgwebd.github.io/carpet-care-3/sitemap.xml
