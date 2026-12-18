@@ -1,9 +1,9 @@
 html{overflow-x:hidden}
-@font-face{font-family:"Bebas";src:url("../fonts/bebas.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Instr";src:url("../fonts/instrument-italic.woff2") format("woff2");font-style:italic;font-display:swap}
-@font-face{font-family:"Instr";src:url("../fonts/instrument.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Manrope";src:url("../fonts/manrope-500.woff2") format("woff2");font-weight:400 600;font-display:swap}
-@font-face{font-family:"Manrope";src:url("../fonts/manrope-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:"Bebas";src:url("fonts/bebas.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Instr";src:url("fonts/instrument-italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Instr";src:url("fonts/instrument.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Manrope";src:url("fonts/manrope-500.woff2") format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"Manrope";src:url("fonts/manrope-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
 :root{
  --ink:#0e1c36; --ink2:#16294d; --royal:#2f4f9e; --peri:#6f8fdc; --peri-l:#b9c9f0;
  --red:#c8373a; --red-d:#a3282b; --brass:#d8b26a; --brass-d:#b08a3e;
